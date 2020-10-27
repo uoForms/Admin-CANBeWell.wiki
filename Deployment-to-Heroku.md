@@ -1,3 +1,5 @@
+Deployment can be done through the Heroku Admin panel. Below is the manual process to deploy changes to Heroku.
+
 To deploy to Heroku, you first need to [install Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli) on your machine. 
 
 If this is the first time you are deploying the app to Heroku, you should first log in:
