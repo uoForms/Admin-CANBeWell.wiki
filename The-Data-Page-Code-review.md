@@ -1,1 +1,0 @@
-Google drive: https://drive.google.com/drive/folders/1WVaO_vfNb24sfkGPTSHgYja4veBkYa6q
