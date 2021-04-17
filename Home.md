@@ -12,5 +12,5 @@ Google Drive: https://drive.google.com/drive/folders/15uyWqeC3eIXL9o2N1BLDS2NkE8
 # Warning!
 
 Under no circumstances, No member is allowed to touch the main branch (develop branch). Every member should have their own branches and work on their local machine. 
-After adding some code to their branch or any changes, testing will be arranged by team manager and when the outcome is successful the code will be added to the main branch (Develop) by Project Manager(Admin Manager).  
+After adding some code to their branch or any changes, testing will be arranged by team manager and when the outcome is successful the code will be added to the main branch (develop branch) by Project Manager(Admin Manager).  
  
