@@ -5,7 +5,7 @@ Admin main website is: http://canbewell.pythonanywhere.com/
 
 This is a private website which only allows the members to get access to the contents and private information related to the CANBeWell application.
 
-Every member of Admin website and CANBeWell developers need to have credentials to get access to Admin pages!
+Every member of Admin team and CANBeWell developers need to have credentials to get access to Admin pages!
 
 Google Drive: https://drive.google.com/drive/folders/15uyWqeC3eIXL9o2N1BLDS2NkE8UbP7yC
 
